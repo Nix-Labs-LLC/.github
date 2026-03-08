@@ -1,0 +1,6 @@
+{
+  "name": "Preview URL Comment",
+  "description": "Posts the Cloudflare Pages preview deployment URL as a PR comment.",
+  "iconName": "octicon-link",
+  "categories": ["continuous-integration"]
+}
