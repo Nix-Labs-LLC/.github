@@ -1,0 +1,6 @@
+{
+  "name": "Lighthouse CI",
+  "description": "Runs Lighthouse on Cloudflare Pages preview deployments and posts results as a PR comment.",
+  "iconName": "octicon-light-bulb",
+  "categories": ["continuous-integration"]
+}
